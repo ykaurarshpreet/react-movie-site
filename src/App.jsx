@@ -2,16 +2,12 @@ import './App.css';
 import './pages/Home';
 
 function App() {
-  
-
   return (
     
-      <div>
-        <h1>Vite + React</h1>
-      </div>
-      
-      
-  )
+      <>
+        <Home />
+      </>
+  );
 }
 
-export default App
+export default App;
